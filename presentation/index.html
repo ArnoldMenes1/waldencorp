@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#06112A">
+<meta name="description" content="Présentation institutionnelle de Walden Corp — Engineering Reliable Solutions.">
+<title>Walden Corp — Présentation</title>
+<link rel="icon" href="../favicon-blue.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#06112A;--navy2:#0C1E44;--blue:#4C7DFF;--ice:#EDF2FC;--white:#fff;--yellow:#FFC233;--muted:#9DB0D8;--line:rgba(237,242,252,.15);--head:'Bricolage Grotesque',system-ui,sans-serif;--body:'Figtree',system-ui,sans-serif}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:var(--navy);color:var(--ice);font-family:var(--body)}button{font:inherit}
+.deck{position:relative;width:100%;height:100%;isolation:isolate;background:radial-gradient(ellipse at 75% 20%,rgba(76,125,255,.12),transparent 36%),var(--navy)}
+.deck:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.18;background-image:linear-gradient(rgba(237,242,252,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(237,242,252,.09) 1px,transparent 1px);background-size:64px 64px;mask-image:linear-gradient(90deg,black,transparent 88%)}
+.topbar{position:absolute;z-index:30;top:0;left:0;right:0;height:76px;padding:0 clamp(22px,5vw,76px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:rgba(6,17,42,.58);backdrop-filter:blur(18px)}
+.brand{display:flex;align-items:center;gap:12px;font:800 15px var(--head);letter-spacing:.12em}.brand img{width:30px;height:30px;object-fit:contain;filter:brightness(0) invert(1)}.brand small{display:block;font:600 9px var(--body);letter-spacing:.18em;color:var(--muted);margin-top:3px}
+.top-actions{display:flex;align-items:center;gap:10px}.top-actions button,.navbtn{border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--ice);border-radius:999px;padding:9px 14px;cursor:pointer;transition:.25s}.top-actions button:hover,.navbtn:hover{background:var(--blue);border-color:var(--blue);transform:translateY(-2px)}
+.slide{position:absolute;inset:76px 0 78px;padding:clamp(26px,6vw,92px) clamp(24px,8vw,120px);display:grid;align-items:center;opacity:0;visibility:hidden;transform:translateX(42px) scale(.985);transition:opacity .65s cubic-bezier(.2,.8,.2,1),transform .75s cubic-bezier(.2,.8,.2,1),visibility .65s;overflow:hidden}
+.slide.active{opacity:1;visibility:visible;transform:none;z-index:2}.slide.exit-left{transform:translateX(-42px) scale(.985)}
+.slide-inner{width:min(100%,1280px);margin:auto;position:relative;z-index:2}.eyebrow{display:flex;align-items:center;gap:12px;color:var(--blue);font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;margin-bottom:24px}.eyebrow:before{content:"";width:30px;height:2px;background:var(--yellow)}
+h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:var(--head);letter-spacing:-.045em}h1{font-size:clamp(54px,9.2vw,132px);line-height:.88;max-width:900px;margin-bottom:26px}h2{font-size:clamp(42px,6.3vw,82px);line-height:.98;max-width:920px;margin-bottom:22px}h3{font-size:clamp(20px,2.3vw,29px);line-height:1.1;margin-bottom:12px}p{color:#B7C5E2;font-size:clamp(15px,1.45vw,19px);line-height:1.65;max-width:650px}
+.accent{color:var(--yellow)}.blue{color:#83A4FF}.muted{color:var(--muted)}.lead{font-size:clamp(19px,2vw,26px);max-width:670px;color:#D4DDF0}.micro{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.cover{min-height:100%;display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:3vw}.cover-copy{position:relative;z-index:3}.cover h1{font-size:clamp(64px,11vw,154px);line-height:.78;letter-spacing:-.07em}.cover .subtitle{font:600 clamp(14px,1.5vw,18px) var(--body);letter-spacing:.22em;color:#C4D2EF;margin:28px 0 20px}.cover .lead{max-width:520px}.cover-meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:44px;color:var(--muted);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.hero-art{height:min(66vh,610px);min-height:340px;position:relative;perspective:1100px;display:grid;place-items:center}.orbital{position:absolute;width:min(42vw,500px);aspect-ratio:1;border:1px solid rgba(131,164,255,.3);border-radius:50%;transform:rotateX(67deg) rotateZ(-22deg);animation:orbit 24s linear infinite}.orbital.two{width:min(34vw,400px);transform:rotateX(67deg) rotateZ(50deg);animation-direction:reverse;border-color:rgba(255,194,51,.25)}.core{position:relative;width:190px;height:190px;transform-style:preserve-3d;animation:float 7s ease-in-out infinite}.core span{position:absolute;inset:0;border:1px solid rgba(255,255,255,.28);background:linear-gradient(145deg,rgba(76,125,255,.8),rgba(12,30,68,.45));box-shadow:inset 0 0 50px rgba(255,255,255,.12),0 35px 80px rgba(0,0,0,.3);backdrop-filter:blur(4px)}.core span:nth-child(1){transform:translateZ(70px)}.core span:nth-child(2){transform:rotateY(90deg) translateZ(70px)}.core span:nth-child(3){transform:rotateX(90deg) translateZ(70px)}.core span:nth-child(4){transform:translateZ(-70px)}.core:after{content:"W";position:absolute;inset:0;display:grid;place-items:center;font:800 88px var(--head);color:white;text-shadow:0 8px 35px rgba(0,0,0,.35);transform:translateZ(90px)}
+@keyframes orbit{to{transform:rotateX(67deg) rotateZ(338deg)}}@keyframes float{50%{transform:translateY(-18px) rotateX(8deg) rotateY(-12deg)}}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,5vw,80px);align-items:center}.cols.three{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.statement{font:700 clamp(29px,4vw,52px)/1.12 var(--head);letter-spacing:-.04em;max-width:900px}.rule{height:1px;background:var(--line);margin:26px 0}
+.panel{background:linear-gradient(145deg,rgba(255,255,255,.075),rgba(255,255,255,.025));border:1px solid var(--line);padding:clamp(22px,3vw,34px);min-height:210px;position:relative;overflow:hidden}.panel:after{content:"";position:absolute;width:120px;height:120px;border:1px solid rgba(76,125,255,.3);border-radius:50%;right:-45px;bottom:-45px;box-shadow:0 0 0 16px rgba(76,125,255,.035),0 0 0 32px rgba(76,125,255,.025)}.panel .num{font:700 12px var(--head);color:var(--yellow);letter-spacing:.15em;margin-bottom:28px}.panel p{font-size:15px;margin-bottom:0}.panel h3{max-width:260px}
+.pill{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:999px;padding:10px 15px;font-size:13px;color:#D9E2F4;margin:5px}.pill:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--yellow)}
+.list{display:grid;gap:17px}.list-item{display:grid;grid-template-columns:48px 1fr;gap:16px;align-items:start}.list-item .index{font:700 13px var(--head);color:var(--yellow);padding-top:4px}.list-item p{font-size:15px;margin:0}
+.cap-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:38px}.cap{padding:22px 16px;border-top:2px solid var(--blue);background:rgba(255,255,255,.045);min-height:150px}.cap b{display:block;font:700 18px var(--head);margin:0 0 10px}.cap span{color:var(--muted);font-size:12px;line-height:1.5}
+.process{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:45px}.step{position:relative;padding:22px 18px 0 0;border-top:1px solid rgba(131,164,255,.45)}.step:before{content:"";position:absolute;width:9px;height:9px;top:-5px;left:0;background:var(--yellow);border-radius:50%;box-shadow:0 0 0 5px rgba(255,194,51,.12)}.step strong{display:block;font:700 19px var(--head);margin:0 0 10px}.step p{font-size:13px;line-height:1.5;padding-right:10px}
+.big-quote{font:700 clamp(35px,5.5vw,72px)/1.03 var(--head);letter-spacing:-.05em;max-width:1000px}.big-quote:before{content:"“";display:block;color:var(--yellow);font-size:1.5em;line-height:.6;margin-bottom:24px}
+.metric{font:800 clamp(45px,7vw,92px)/.9 var(--head);letter-spacing:-.06em;color:var(--yellow)}.metric-label{color:#C2CEE7;font-size:13px;line-height:1.5;max-width:190px;margin-top:15px}
+.project{border:1px solid var(--line);background:rgba(255,255,255,.035);padding:24px;min-height:230px;position:relative}.project .tag{font-size:10px;color:var(--yellow);letter-spacing:.15em;text-transform:uppercase;font-weight:700}.project h3{margin:24px 0 10px}.project p{font-size:13px;line-height:1.55}.project:after{content:"↗";position:absolute;right:22px;top:18px;color:var(--blue);font-size:20px}
+.roadmap{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:40px}.phase{padding:22px;border:1px solid var(--line);background:rgba(255,255,255,.035)}.phase span{font:700 11px var(--head);color:var(--yellow);letter-spacing:.15em}.phase h3{margin:20px 0 10px}.phase p{font-size:13px}
+.closing{display:grid;grid-template-columns:1fr .5fr;align-items:center;gap:30px}.closing-mark{font:800 clamp(140px,25vw,330px)/.8 var(--head);color:transparent;-webkit-text-stroke:1px rgba(131,164,255,.6);text-align:center;transform:rotate(-8deg)}
+.bottom{position:absolute;z-index:30;bottom:0;left:0;right:0;height:78px;padding:0 clamp(22px,5vw,76px);display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line);background:rgba(6,17,42,.65);backdrop-filter:blur(18px)}.counter{font:600 12px var(--head);letter-spacing:.12em;color:var(--muted);min-width:90px}.counter b{color:var(--ice);font-size:16px}.progress{height:2px;background:rgba(255,255,255,.1);position:absolute;top:0;left:0;right:0}.progress span{display:block;height:100%;background:var(--yellow);width:0;transition:width .45s}.controls{display:flex;align-items:center;gap:8px}.navbtn{width:42px;height:42px;padding:0;font-size:18px}.dots{display:flex;gap:6px;margin:0 12px}.dots button{width:6px;height:6px;border:0;border-radius:20px;background:rgba(255,255,255,.25);padding:0;cursor:pointer;transition:.25s}.dots button.active{width:24px;background:var(--yellow)}
+.kbd{font-size:10px;color:var(--muted);letter-spacing:.08em}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .8s cubic-bezier(.2,.8,.2,1)}.active .reveal{opacity:1;transform:none}.active .reveal:nth-child(2){transition-delay:.1s}.active .reveal:nth-child(3){transition-delay:.2s}.active .reveal:nth-child(4){transition-delay:.3s}
+@media(max-width:900px){.cover{grid-template-columns:1fr}.hero-art{position:absolute;right:-14%;top:12%;width:54%;height:60%;opacity:.55;z-index:0}.cover-copy{max-width:720px}.cols.three{grid-template-columns:repeat(2,1fr)}.cap-grid{grid-template-columns:repeat(3,1fr)}.process{grid-template-columns:repeat(3,1fr);row-gap:24px}.roadmap{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.topbar{height:64px}.brand img{width:25px;height:25px}.brand{font-size:12px}.brand small{font-size:8px}.top-actions button{padding:8px 10px;font-size:11px}.slide{inset:64px 0 68px;padding:28px 24px;overflow-y:auto;align-items:center}.bottom{height:68px;padding:0 20px}.cols,.cols.three{grid-template-columns:1fr;gap:14px}.panel{min-height:unset;padding:20px}.panel .num{margin-bottom:16px}.cap-grid{grid-template-columns:repeat(2,1fr);gap:8px}.cap{min-height:unset;padding:16px 12px}.process{grid-template-columns:1fr 1fr;gap:18px}.step{padding-top:17px}.roadmap{grid-template-columns:1fr 1fr}.phase{padding:16px}.phase h3{font-size:18px}.project{min-height:unset;padding:18px}.project h3{margin:18px 0 8px}.dots{gap:4px;margin:0 6px}.dots button{width:5px}.dots button.active{width:17px}.kbd{display:none}.counter{min-width:64px;font-size:10px}.navbtn{width:36px;height:36px}.closing{grid-template-columns:1fr}.closing-mark{display:none}.hero-art{right:-32%;width:85%;opacity:.35}.cover h1{font-size:clamp(58px,16vw,100px)}.cover-meta{margin-top:28px}.lead{font-size:17px}.statement{font-size:29px}}
+@media(max-height:680px) and (min-width:621px){.slide{padding-top:28px;padding-bottom:28px}.hero-art{height:48vh}.panel{min-height:170px}.cap{min-height:120px;padding:16px}.process{margin-top:25px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+@media print{html,body{height:auto;overflow:visible;background:#06112A!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.deck{height:auto}.topbar,.bottom{display:none}.slide{position:relative;inset:auto;display:grid!important;visibility:visible!important;opacity:1!important;transform:none!important;width:100%;height:100vh;page-break-after:always;break-after:page;padding:50px}.slide:last-of-type{page-break-after:auto}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="deck" id="deck">
+<header class="topbar">
+  <div class="brand"><img src="../Icon_Only_Blue-removebg.png" alt=""><div>WALDEN CORP<small>ENGINEERING RELIABLE SOLUTIONS</small></div></div>
+  <div class="top-actions"><button id="overviewBtn" type="button" title="Vue d'ensemble (O)">Vue d'ensemble</button><button id="fullBtn" type="button" title="Plein écran (F)">Plein écran</button></div>
+</header>
+<main id="slides">
+<section class="slide active" aria-label="1. Couverture">
+ <div class="slide-inner cover">
+  <div class="cover-copy">
+   <div class="eyebrow reveal">Présentation institutionnelle</div>
+   <h1 class="reveal">WALDEN<br><span class="accent">CORP.</span></h1>
+   <div class="subtitle reveal">ENGINEERING RELIABLE SOLUTIONS</div>
+   <p class="lead reveal">Building technology that moves businesses forward.</p>
+   <div class="cover-meta reveal"><span>Logiciels & systèmes numériques</span><span>Présentation — 2026</span></div>
+  </div>
+  <div class="hero-art" aria-hidden="true"><div class="orbital"></div><div class="orbital two"></div><div class="core"><span></span><span></span><span></span><span></span></div></div>
+ </div>
+</section>
+<section class="slide" aria-label="2. Introduction">
+ <div class="slide-inner">
+  <div class="eyebrow reveal">01 / Notre conviction</div>
+  <div class="cols">
+   <div><h2 class="reveal">La technologie n'est pas une fin.</h2><h2 class="reveal"><span class="accent">C'est un levier.</span></h2></div>
+   <div><p class="lead reveal">Une entreprise n'a pas besoin d'un outil de plus. Elle a besoin de solutions qui rendent son activité plus claire, plus fluide et plus fiable.</p><div class="rule"></div><p class="reveal">Walden Corp part des enjeux opérationnels pour concevoir des produits numériques utiles, cohérents et durables.</p></div>
+  </div>
+ </div>
+</section>
+<section class="slide" aria-label="3. Qui sommes-nous">
+ <div class="slide-inner">
+  <div class="eyebrow reveal">02 / Identité</div>
+  <h2 class="reveal">Une ingénierie logicielle <span class="blue">orientée résultats.</span></h2>
+  <p class="lead reveal">Walden Corp est une initiative de conception et de développement de solutions numériques, pensée pour transformer des besoins métiers en systèmes concrets.</p>
+  <div class="cols three" style="margin-top:42px">
+   <article class="panel reveal"><div class="num">01 — COMPRENDRE</div><h3>Le problème avant l'outil.</h3><p>Analyser le contexte, les utilisateurs et les contraintes réelles avant de choisir une technologie.</p></article>
+   <article class="panel reveal"><div class="num">02 — CONSTRUIRE</div><h3>La solution adaptée.</h3><p>Concevoir une réponse logicielle structurée, compréhensible et alignée sur l'objectif.</p></article>
+   <article class="panel reveal"><div class="num">03 — FAIRE ÉVOLUER</div><h3>La valeur dans le temps.</h3><p>Privilégier des fondations maintenables, réutilisables et capables d'évoluer.</p></article>
+  </div>
+ </div>
+</section>
+<section class="slide" aria-label="4. Enjeux">
+ <div class="slide-inner">
+  <div class="eyebrow reveal">03 / Le contexte</div>
+  <h2 class="reveal">Les frictions opérationnelles freinent la progression.</h2>
+  <p class="lead reveal">Dans de nombreuses organisations, les processus numériques ne suivent pas toujours le rythme des besoins métiers.</p>
+  <div class="cols three" style="margin-top:34px">
+   <article class="panel reveal"><div class="num">A</div><h3>Outils fragmentés</h3><p>Des informations dispersées et des systèmes qui communiquent difficilement.</p></article>
+   <article class="panel reveal"><div class="num">B</div><h3>Tâches répétitives</h3><p>Des opérations manuelles qui consomment du temps et rendent les processus fragiles.</p></article>
+   <article class="panel reveal"><div class="num">C</div><h3>Manque de visibilité</h3><p>Des données difficiles à exploiter pour suivre l'activité et décider sereinement.</p></article>
+  </div>
+ </div>
+</section>
+<section class="slide" aria-label="5. Mission et vision">
+ <div class="slide-inner">
+  <div class="eyebrow reveal">04 / Notre direction</div>
+  <div class="cols">
+   <div><div class="micro reveal">Notre mission</div><h2 class="reveal">Rendre le numérique <span class="accent">utile.</span></h2><p class="reveal">Concevoir et développer des solutions logicielles qui répondent à des besoins concrets, simplifient le travail et renforcent la capacité d'action des organisations.</p></div>
+   <div><div class="micro reveal">Notre vision</div><h2 class="reveal">Construire des systèmes <span class="blue">qui durent.</span></h2><p class="reveal">Faire de l'ingénierie logicielle un moteur de fiabilité, d'efficacité et d'évolution pour les entreprises.</p><div class="rule"></div><p class="statement reveal">Moins de complexité subie. Plus de maîtrise.</p></div>
+  </div>
+ </div>
+</section>
+<section class="slide" aria-label="6. Domaines d'expertise">
+ <div class="slide-inner">
+  <div class="eyebrow reveal">05 / Nos domaines</div>
+  <h2 class="reveal">Des compétences complémentaires. <span class="accent">Une même exigence.</span></h2>
+  <div class="cap-grid">
+   <div class="cap reveal"><b>Web</b><span>Sites, plateformes et applications métier.</span></div>
+   <div class="cap reveal"><b>Mobile</b><span>Expériences pensées pour les usages mobiles.</span></div>
+   <div class="cap reveal"><b>Desktop</b><span>Outils spécialisés et logiciels de productivité.</span></div>
+   <div class="cap reveal"><b>Intelligence artificielle</b><span>Analyse, assistance et traitement intelligent.</span></div>
+   <div class="cap reveal"><b>Automatisation</b><span>Workflows et réduction des tâches répétitives.</span></div>
+  </div>
+  <div style="margin-top:30px" class="reveal"><span class="pill">Analyse & conception</span><span class="pill">Architecture logicielle</span><span class="pill">Intégration</span><span class="pill">Qualité & maintenance</span></div>
+ </div>
+</section>
+<section class="slide" aria-label="7. Notre approche">
+ <div class="slide-inner">
+  <div class="eyebrow reveal">06 / Notre approche</div>
+  <div class="big-quote reveal">Nous ne cherchons pas à vendre de la technologie. <span class="accent">Nous cherchons à produire un résultat.</span></div>
+  <div class="cols" style="margin-top:38px">
+   <p class="reveal">Le choix technique vient après la compréhension du besoin. Une solution n'est pertinente que si elle améliore réellement une situation, et si elle peut être adoptée par ses utilisateurs.</p>
+   <div class="list reveal">
+    <div class="list-item"><div class="index">01</div><div><h3>Usage avant tendance</h3><p>Choisir la technologie en fonction de son utilité.</p></div></div>
+    <div class="list-item"><div class="index">02</div><div><h3>Clarté avant complexité</h3><p>Réduire les frictions et rendre le système compréhensible.</p></div></div>
+    <div class="list-item"><div class="index">03</div><div><h3>Durabilité avant raccourci</h3><p>Construire des bases saines pour les évolutions futures.</p></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+<section class="slide" aria-label="8. Méthodologie">
+ <div class="slide-inner">
+  <div class="eyebrow reveal">07 / Notre méthode</div>
+  <h2 class="reveal">Du besoin à la <span class="blue">solution opérationnelle.</span></h2>
+  <p class="lead reveal">Un processus structuré pour limiter les zones d'incertitude et garder le projet aligné sur son objectif.</p>
+  <div class="process">
+   <div class="step reveal"><strong>Découvrir</strong><p>Comprendre le besoin, les utilisateurs et les contraintes.</p></div>
+   <div class="step reveal"><strong>Concevoir</strong><p>Définir le périmètre, l'expérience et l'architecture.</p></div>
+   <div class="step reveal"><strong>Développer</strong><p>Construire par étapes, avec des validations régulières.</p></div>
+   <div class="step reveal"><strong>Vérifier</strong><p>Tester les parcours, la qualité et les cas limites.</p></div>
+   <div class="step reveal"><strong>Faire évoluer</strong><p>Livrer, documenter et préparer la suite.</p></div>
+  </div>
+ </div>
+</section>
+<section class="slide" aria-label="9. Principes d'ingénierie">
+ <div class="slide-inner">
+  <div class="eyebrow reveal">08 / Nos standards</div>
+  <h2 class="reveal">La fiabilité se construit <span class="accent">à chaque décision.</span></h2>
+  <div class="cols three" style="margin-top:36px">
+   <article class="panel reveal"><div class="num">01</div><h3>Fiabilité</h3><p>Des comportements prévisibles, des parcours cohérents et une attention portée aux cas réels.</p></article>
+   <article class="panel reveal"><div class="num">02</div><h3>Sécurité</h3><p>Une approche responsable des accès, des données et des échanges entre systèmes.</p></article>
+   <article class="panel reveal"><div class="num">03</div><h3>Maintenabilité</h3><p>Un code structuré, documenté et compréhensible pour faciliter les évolutions.</p></article>
+   <article class="panel reveal"><div class="num">04</div><h3>Réutilisabilité</h3><p>Des composants et des fondations conçus pour éviter de reconstruire inutilement.</p></article>
+   <article class="panel reveal"><div class="num">05</div><h3>Accessibilité</h3><p>Des interfaces lisibles et des usages qui tiennent compte de différents contextes.</p></article>
+   <article class="panel reveal"><div class="num">06</div><h3>Mesure</h3><p>Évaluer la solution selon le besoin initial, et non selon l'effet visuel seul.</p></article>
+  </div>
+ </div>
+</section>
+<section class="slide" aria-label="10. Initiatives">
+ <div class="slide-inner">
+  <div class="eyebrow reveal">09 / Initiatives & prototypes</div>
+  <h2 class="reveal">Des idées transformées en <span class="blue">produits concrets.</span></h2>
+  <p class="reveal">Quelques chantiers de conception et de développement illustrant les domaines explorés par Walden Corp. Leur statut est présenté avec transparence : il s'agit d'initiatives en développement, pas de références clients revendiquées.</p>
+  <div class="cols three" style="margin-top:28px">
+   <article class="project reveal"><div class="tag">Web · BTP</div><h3>BuildSite</h3><p>Une expérience de commande structurée pour la création de sites web destinés aux professionnels du bâtiment.</p></article>
+   <article class="project reveal"><div class="tag">Productivité · Documents</div><h3>ProposalKit</h3><p>Un outil de création de propositions commerciales pour indépendants, consultants et petites entreprises.</p></article>
+   <article class="project reveal"><div class="tag">Conformité · RGPD</div><h3>DSAR Pilot</h3><p>Une plateforme en conception pour organiser le traitement des demandes d'exercice des droits.</p></article>
+   <article class="project reveal"><div class="tag">IA · Analyse</div><h3>FinGuard AI</h3><p>Un projet d'analyse de transactions visant à explorer la détection d'opérations financières atypiques.</p></article>
+   <article class="project reveal"><div class="tag">Commerce · E-commerce</div><h3>Ctrl-Tech</h3><p>Une expérience de vente en ligne orientée produits technologiques et gestion de commandes.</p></article>
+   <article class="project reveal"><div class="tag">Recherche & développement</div><h3>Exploration continue</h3><p>Prototyper, confronter les hypothèses et améliorer les solutions avant leur mise en service.</p></article>
+  </div>
+ </div>
+</section>
+<section class="slide" aria-label="11. Modèle de création de valeur">
+ <div class="slide-inner">
+  <div class="eyebrow reveal">10 / Création de valeur</div>
+  <h2 class="reveal">Des solutions pensées autour de <span class="accent">l'impact métier.</span></h2>
+  <div class="cols" style="margin-top:34px">
+   <div><p class="lead reveal">La valeur d'un projet ne se limite pas à sa livraison. Elle se mesure aussi à sa capacité à être utilisé, maintenu et adapté.</p><div class="rule"></div><p class="reveal">L'approche de Walden Corp combine des prestations de développement sur mesure et la conception progressive de produits numériques réutilisables.</p></div>
+   <div class="list reveal">
+    <div class="list-item"><div class="index">01</div><div><h3>Projets sur mesure</h3><p>Répondre à un besoin spécifique avec un périmètre clair.</p></div></div>
+    <div class="list-item"><div class="index">02</div><div><h3>Solutions spécialisées</h3><p>Structurer des outils conçus pour des problèmes métier récurrents.</p></div></div>
+    <div class="list-item"><div class="index">03</div><div><h3>Évolution continue</h3><p>Améliorer les produits selon les retours et les usages observés.</p></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+<section class="slide" aria-label="12. Feuille de route">
+ <div class="slide-inner">
+  <div class="eyebrow reveal">11 / Trajectoire</div>
+  <h2 class="reveal">Construire avec méthode. <span class="blue">Grandir avec cohérence.</span></h2>
+  <p class="reveal">Une progression par étapes, sans confondre ambition et maturité opérationnelle.</p>
+  <div class="roadmap">
+   <article class="phase reveal"><span>PHASE 01</span><h3>Structurer</h3><p>Formaliser l'identité, les standards, les offres et les fondations techniques.</p></article>
+   <article class="phase reveal"><span>PHASE 02</span><h3>Valider</h3><p>Confronter les propositions aux besoins réels et recueillir des retours utiles.</p></article>
+   <article class="phase reveal"><span>PHASE 03</span><h3>Déployer</h3><p>Mettre en service les solutions validées et assurer leur qualité.</p></article>
+   <article class="phase reveal"><span>PHASE 04</span><h3>Développer</h3><p>Renforcer les capacités, les partenariats et le portefeuille de produits.</p></article>
+  </div>
+ </div>
+</section>
+<section class="slide" aria-label="13. Conclusion">
+ <div class="slide-inner closing">
+  <div>
+   <div class="eyebrow reveal">WALDEN CORP / CONCLUSION</div>
+   <h2 class="reveal">L'ingénierie au service du <span class="accent">progrès.</span></h2>
+   <p class="lead reveal">Nous construisons des solutions numériques avec une idée simple : la technologie doit aider les organisations à mieux avancer.</p>
+   <div class="rule"></div>
+   <div class="subtitle reveal" style="font:700 13px var(--body);letter-spacing:.2em">ENGINEERING RELIABLE SOLUTIONS</div>
+   <p class="muted reveal" style="font-size:13px;margin-top:30px">Merci pour votre attention.<br>Échanges & questions</p>
+  </div>
+  <div class="closing-mark reveal" aria-hidden="true">W</div>
+ </div>
+</section>
+</main>
+<footer class="bottom">
+ <div class="counter"><b id="current">01</b><span> / 13</span></div>
+ <div class="controls"><span class="kbd">← → POUR NAVIGUER</span><div class="dots" id="dots" aria-label="Navigation entre diapositives"></div><button class="navbtn" id="prev" aria-label="Diapositive précédente">←</button><button class="navbtn" id="next" aria-label="Diapositive suivante">→</button></div>
+ <div class="micro" id="sectionLabel">INTRODUCTION</div>
+ <div class="progress"><span id="progress"></span></div>
+</footer>
+<div id="overview" hidden style="position:fixed;z-index:50;inset:0;background:rgba(6,17,42,.97);backdrop-filter:blur(18px);padding:100px 5vw 40px;overflow:auto">
+ <button id="closeOverview" class="navbtn" style="position:fixed;right:5vw;top:22px">✕</button><div id="thumbs" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;max-width:1400px;margin:auto"></div>
+</div>
+<script>
+(()=>{
+ const slides=[...document.querySelectorAll('.slide')],dots=document.getElementById('dots'),current=document.getElementById('current'),progress=document.getElementById('progress'),label=document.getElementById('sectionLabel');
+ const names=['COUVERTURE','INTRODUCTION','IDENTITÉ','CONTEXTE','MISSION & VISION','EXPERTISE','APPROCHE','MÉTHODE','STANDARDS','INITIATIVES','VALEUR','TRAJECTOIRE','CONCLUSION'];
+ let index=0,locked=false;
+ slides.forEach((s,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Aller à la diapositive '+(i+1));b.addEventListener('click',()=>go(i));dots.appendChild(b)});
+ const dotButtons=[...dots.children];
+ function go(next){
+  if(locked||next<0||next>=slides.length||next===index)return;
+  locked=true;const old=index;slides[old].classList.remove('active');slides[old].classList.add(next>old?'exit-left':'');index=next;
+  slides[index].classList.remove('exit-left');slides[index].classList.add('active');
+  dotButtons.forEach((b,i)=>b.classList.toggle('active',i===index));
+  current.textContent=String(index+1).padStart(2,'0');progress.style.width=((index+1)/slides.length*100)+'%';label.textContent=names[index];
+  setTimeout(()=>{slides[old].classList.remove('exit-left');locked=false},760);
+  history.replaceState(null,'','#slide-'+(index+1));
+ }
+ function next(){go(Math.min(index+1,slides.length-1))}function prev(){go(Math.max(index-1,0))}
+ document.getElementById('next').addEventListener('click',next);document.getElementById('prev').addEventListener('click',prev);
+ dotButtons[0].classList.add('active');progress.style.width=(1/slides.length*100)+'%';
+ document.addEventListener('keydown',e=>{
+  if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){e.preventDefault();next()}
+  if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();prev()}
+  if(e.key==='Home')go(0);if(e.key==='End')go(slides.length-1);
+  if(e.key.toLowerCase()==='f')toggleFull();if(e.key.toLowerCase()==='o')openOverview();
+  if(e.key==='Escape')closeOverview();
+ });
+ let touchX=0;document.addEventListener('touchstart',e=>touchX=e.changedTouches[0].screenX,{passive:true});
+ document.addEventListener('touchend',e=>{const dx=e.changedTouches[0].screenX-touchX;if(Math.abs(dx)>60)(dx<0?next:prev)()},{passive:true});
+ async function toggleFull(){try{if(!document.fullscreenElement)await document.documentElement.requestFullscreen();else await document.exitFullscreen()}catch(e){}}
+ document.getElementById('fullBtn').addEventListener('click',toggleFull);
+ const overview=document.getElementById('overview'),thumbs=document.getElementById('thumbs');
+ function openOverview(){overview.hidden=false;thumbs.innerHTML='';slides.forEach((s,i)=>{const b=document.createElement('button');b.style.cssText='text-align:left;color:#EDF2FC;background:#0C1E44;border:1px solid rgba(237,242,252,.15);padding:18px;border-radius:14px;min-height:110px;cursor:pointer';b.innerHTML='<span style="display:block;color:#FFC233;font-size:11px;margin-bottom:12px">DIAPOSITIVE '+String(i+1).padStart(2,'0')+'</span><strong style="font:700 17px Bricolage Grotesque,system-ui">'+names[i]+'</strong>';b.addEventListener('click',()=>{closeOverview();go(i)});thumbs.appendChild(b)})}
+ function closeOverview(){overview.hidden=true}
+ document.getElementById('overviewBtn').addEventListener('click',openOverview);document.getElementById('closeOverview').addEventListener('click',closeOverview);
+ const hash=location.hash.match(/slide-(\d+)/);if(hash){const n=Math.min(slides.length,Math.max(1,+hash[1]))-1;if(n)go(n)}
+})();
+</script>
+</div>
+</body>
+</html>
